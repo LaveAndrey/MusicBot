@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+logs/
+.pot-provider/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
